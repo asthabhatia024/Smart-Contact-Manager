@@ -1,0 +1,124 @@
+body{
+    background:#e2e2e2 !important;
+}
+
+.bg-primary{
+    background:#20B2AA !important;
+}
+
+.banner{
+    width:100%;
+    min-height:93vh;
+    background-image:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8)),url("/img/smart_contact1.jpg"); /* ✔ correct path */
+    background-repeat: no-repeat;   /* ✔ stop repeating */
+    background-size: 105% 105%;         /* ✔ full screen */
+    background-position: center;    /* ✔ center image */
+    color:white;
+}
+.my-card{
+	padding:15px;
+	background:#FFFFFF
+	
+}
+#login .container #login-row #login-column #login-box {
+  margin-top: 120px;
+  max-width: 600px;
+  min-height: 320px;
+  border: 1px solid #20B2AA;
+  background-color: white;
+}
+#login .container #login-row #login-column #login-box #login-form {
+  padding: 20px;
+}
+#login .container #login-row #login-column #login-box #login-form #register-link {
+  margin-top: 15px;
+}
+/* Login page text color */
+#login #login-form,
+#login #login-form label,
+#login #login-form h3,
+#login #login-form a {
+  color: #20B2AA;
+}
+/* side bar*/
+@media only screen and (max-width:600px){
+	.sidebar{
+	display:none;
+	width:80% !important;
+	background:white;
+	height:100vh;
+	position:fixed;
+	padding-top:20px;
+}
+.content{
+	margin-left:0!important;
+	
+}
+}
+.sidebar{
+    width:18%;
+    background:white;
+    height:100vh;
+    position:fixed;
+    top:70px;
+    padding-top:20px;
+}
+
+
+.sidebar a{
+	display:block;
+	width:100%;
+	padding:10px 25px;
+	text-decoration:none;
+	color:gray;
+}
+.sidebar a:hover{
+	background:#e2e2e2;
+}
+.sidebar .divider{
+	height:.5px;
+	width:100%;
+	background:#e2e2e2;
+	margin-top:10px;
+}
+.sidebar .crossbtn{
+	position:absolute;
+	top:0;
+	right:35px;
+	font-size:36px;
+	cursor:pointer;
+	
+	
+}
+.content{
+	margin-left:20%;
+	 
+}
+.form-control {
+  padding-left: 15px;
+}
+.content i {
+    margin-top: 25px;
+}
+.add-contact-page {
+    margin-top: 20px;
+}
+
+
+.sidebar {
+    top: 70px;
+}
+.my_profile_picture{
+	width:30px;
+	height:30px;
+	object-fit:cover;
+	border-radius:50%;
+	border:1px solid black;
+	
+}
+
+
+
+
+
+

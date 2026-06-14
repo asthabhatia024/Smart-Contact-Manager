@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{base :: layout(~{::section})}">
+
+<section>
+   <div class="container">
+       <div class="row">
+       
+          <div class="col-md-8 offset-md-2">
+             <div class="my-card mt-3">
+            <!--  <div th:if="${session.message}" th:classappend="${session.message.type}" class="alert" role="alert">
+             <p th:text="${session.message.content}"> </p>
+                   <th:block   th:text="{#session.removeAttribute(message)}"></th:block>-->
+                   <div th:if="${session.message}"
+     th:classappend="${session.message.type}"
+     class="alert"
+     role="alert">
+
+    <p th:text="${session.message.content}"></p>
+
+</div>
+                   
+             </div>
+              <div class="container text-center">
+             <img class="" style="width:80px;"src="" th:src="@{/img/verify.png}" alt=""/>
+          </div>
+                <h1 class="text-center">Register Here!!</h1>
+
+                <form th:action="@{/do_register}" method="post"th:object="${user}" novalidate>
+
+                   <!-- Name -->
+                   <div class="mb-3">
+                        <label class="form-label">Your Name</label>
+                            <input type="text"
+                                  class="form-control"
+                                  th:classappend="${#fields.hasErrors('name')}? ' is-invalid' : ''"
+                                  name="name"
+                                  placeholder="ENTER HERE"
+                                  required
+                                  th:field="*{name}"
+                             />
+                   <div  
+                       class="invalid-feedback"
+                       th:each="e : ${#fields.errors('name')}"
+                       th:text="${e}">
+                             
+                             
+                   </div>
+
+                   <!-- Email -->
+                   <div class="mb-3">
+                      <label class="form-label">Your Email</label>
+                      <input type="email"
+                             class="form-control"
+                             th:classappend="${#fields.hasErrors('email')}? ' is-invalid' : ''"
+                             name="email"
+                             placeholder="ENTER HERE"
+                             required
+                            th:field="*{email}"
+                             />
+                             <div  
+                       class="invalid-feedback"
+                       th:each="e : ${#fields.errors('email')}"
+                       th:text="${e}">
+                             
+                               
+      
+    </div>
+                   </div>
+
+                   <!-- Password -->
+                   <div class="mb-3">
+                      <label class="form-label">Your Password</label>
+                      <input type="password"
+                             class="form-control"
+                              th:classappend="${#fields.hasErrors('password')}? ' is-invalid' : ''"
+                             name="password"
+                             placeholder="ENTER HERE"
+                             required
+                             />
+                             
+                              <div  
+                       class="invalid-feedback"
+                       th:each="e : ${#fields.errors('password')}"
+                       th:text="${e}">
+                            
+                   </div>
+
+                   <!-- Textarea -->
+                   <div class="form-group">
+                      <textarea th:text="${user.about}"
+                                name="about"
+                                placeholder="ENTER SOMETHING"
+                                rows="10"
+                                class="form-control">
+                                
+                                
+                                </textarea>
+                   </div>
+                   
+                   <!-- terms and condition agreement -->
+                   <div class="form-group form-check">
+                   <input type="checkbox"
+                   name="agreement"
+                   class="form-check-input"
+                   id="agreement"
+                   />
+                   <label for="agreement">Accept terms and condition</label>
+                      </div>
+                   
+
+                   <!-- Buttons -->
+                   <div class="container text-center mt-3">
+                      <button type="submit"
+                              class="btn bg-primary w-100 text-white ">
+                          Submit
+                      </button>
+
+                      <button type="reset"
+                              class="btn btn-warning w-100 text-white">
+                          Reset
+                      </button>
+                   </div>
+
+                </form>
+
+             </div>
+          </div>
+       </div>
+   </div>
+</section>
+
+</html>
+
+
